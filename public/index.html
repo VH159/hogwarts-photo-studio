@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211a35">
+  <meta name="description" content="A magical fantasy photobooth.">
+  <title>HOGWARTS PHOTO STUDIO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">HOGWARTS <span>✦</span></div>
+    <div class="top-label">MAGICAL PHOTO STUDIO · EST. 2000</div>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <div class="sparkle">✧ ✦ 🪄 ✦ ✧</div>
+      <h1>CAPTURE YOUR<br><span>MAGIC!</span></h1>
+      <p>A little magic, a lifetime of memories.</p>
+      <div class="ticket">✦ PLATFORM 9¾ · PHOTO PASS ✦</div>
+    </section>
+
+    <section class="studio">
+      <div class="studio-heading">
+        <span>◉ MAGICAL VIEWFINDER</span>
+        <span class="online">● CAMERA READY</span>
+      </div>
+
+      <div class="camera-area">
+        <video id="camera" autoplay playsinline muted></video>
+        <div class="camera-overlay">
+          <span>REC ●</span>
+          <span>HD ✦</span>
+        </div>
+        <div id="cameraPlaceholder">
+          <div class="camera-icon">📷</div>
+          <p>YOUR MAGICAL CAMERA</p>
+          <small>Cast a spell by clicking START CAMERA</small>
+        </div>
+        <div id="countdown"></div>
+      </div>
+
+      <div class="camera-controls">
+        <button id="startCamera" class="btn secondary">✦ START CAMERA</button>
+        <button id="capture" class="btn primary" disabled>🪄 TAKE 4 PHOTOS</button>
+      </div>
+
+      <p id="status">Your magical adventure awaits...</p>
+    </section>
+
+    <section class="settings">
+      <h2>✦ THE MAGIC WORKSHOP</h2>
+
+      <div class="setting-group">
+        <label for="filter">🪄 MAGICAL FILTERS</label>
+        <select id="filter">
+          <option value="none">Original Spell</option>
+          <option value="vintage">Vintage Wizard</option>
+          <option value="bw">Dark Academia</option>
+          <option value="pink">Love Potion</option>
+          <option value="cool">Frozen Spell</option>
+          <option value="golden">Golden Snitch</option>
+          <option value="forest">Forbidden Forest</option>
+          <option value="moonlight">Moonlight Magic</option>
+          <option value="dream">Enchanted Dream</option>
+        </select>
+        <p class="hint">The camera preview changes instantly when you choose a filter.</p>
+      </div>
+
+      <div class="setting-group">
+        <label for="frame">🖼️ MAGICAL PHOTO FRAMES</label>
+        <select id="frame">
+          <option value="parchment">Enchanted Parchment</option>
+          <option value="hogwarts">Hogwarts Gold</option>
+          <option value="gryffindor">Scarlet Wizard</option>
+          <option value="slytherin">Emerald Potion</option>
+          <option value="ravenclaw">Midnight Raven</option>
+          <option value="hufflepuff">Golden Badger</option>
+          <option value="moon">Moonlight Galaxy</option>
+          <option value="dark">Dark Academia</option>
+          <option value="pink">Love Potion</option>
+          <option value="classic">Classic Cream</option>
+        </select>
+      </div>
+
+      <div class="setting-group">
+        <label>✨ MAGICAL PIXEL ART COLLECTION</label>
+
+        <div class="stickers">
+          <button class="sticker" data-sticker="01_magic_wand.png" data-label="Magic Wand" title="Magic Wand"><img src="stickers/01_magic_wand.png" alt="Magic wand"></button>
+          <button class="sticker" data-sticker="02_wizard_hat.png" data-label="Wizard Hat" title="Wizard Hat"><img src="stickers/02_wizard_hat.png" alt="Wizard hat"></button>
+          <button class="sticker" data-sticker="03_owl_letter.png" data-label="Owl & Letter" title="Owl & Letter"><img src="stickers/03_owl_letter.png" alt="Owl carrying a letter"></button>
+          <button class="sticker" data-sticker="04_purple_potion.png" data-label="Purple Potion" title="Purple Potion"><img src="stickers/04_purple_potion.png" alt="Purple potion"></button>
+          <button class="sticker" data-sticker="05_golden_orb.png" data-label="Golden Orb" title="Golden Orb"><img src="stickers/05_golden_orb.png" alt="Golden orb"></button>
+          <button class="sticker" data-sticker="06_spellbook.png" data-label="Spellbook" title="Spellbook"><img src="stickers/06_spellbook.png" alt="Spellbook"></button>
+          <button class="sticker" data-sticker="07_magic_castle.png" data-label="Magic Castle" title="Magic Castle"><img src="stickers/07_magic_castle.png" alt="Magic castle"></button>
+          <button class="sticker" data-sticker="08_crystal_ball.png" data-label="Crystal Ball" title="Crystal Ball"><img src="stickers/08_crystal_ball.png" alt="Crystal ball"></button>
+          <button class="sticker" data-sticker="09_candelabra.png" data-label="Candelabra" title="Candelabra"><img src="stickers/09_candelabra.png" alt="Candelabra"></button>
+          <button class="sticker" data-sticker="10_round_glasses.png" data-label="Round Glasses" title="Round Glasses"><img src="stickers/10_round_glasses.png" alt="Round glasses"></button>
+          <button class="sticker" data-sticker="11_lightning_bolt.png" data-label="Lightning Bolt" title="Lightning Bolt"><img src="stickers/11_lightning_bolt.png" alt="Lightning bolt"></button>
+          <button class="sticker" data-sticker="12_house_banner.png" data-label="House Banner" title="House Banner"><img src="stickers/12_house_banner.png" alt="House banner"></button>
+          <button class="sticker" data-sticker="13_serpent.png" data-label="Serpent" title="Serpent"><img src="stickers/13_serpent.png" alt="Serpent"></button>
+          <button class="sticker" data-sticker="14_raven.png" data-label="Raven" title="Raven"><img src="stickers/14_raven.png" alt="Raven"></button>
+          <button class="sticker" data-sticker="15_badger.png" data-label="Badger" title="Badger"><img src="stickers/15_badger.png" alt="Badger"></button>
+          <button class="sticker" data-sticker="16_fire_lion.png" data-label="Fire Lion" title="Fire Lion"><img src="stickers/16_fire_lion.png" alt="Fire lion"></button>
+          <button class="sticker" data-sticker="17_white_eagle.png" data-label="White Eagle" title="White Eagle"><img src="stickers/17_white_eagle.png" alt="White eagle"></button>
+          <button class="sticker" data-sticker="18_golden_trophy.png" data-label="Golden Trophy" title="Golden Trophy"><img src="stickers/18_golden_trophy.png" alt="Golden trophy"></button>
+          <button class="sticker" data-sticker="19_heart.png" data-label="Heart" title="Heart"><img src="stickers/19_heart.png" alt="Heart"></button>
+          <button class="sticker" data-sticker="20_star.png" data-label="Star" title="Star"><img src="stickers/20_star.png" alt="Star"></button>
+          <button class="sticker" data-sticker="21_moon.png" data-label="Moon" title="Moon"><img src="stickers/21_moon.png" alt="Moon"></button>
+          <button class="sticker" data-sticker="22_cloud.png" data-label="Cloud" title="Cloud"><img src="stickers/22_cloud.png" alt="Cloud"></button>
+          <button class="sticker" data-sticker="23_green_potion.png" data-label="Green Potion" title="Green Potion"><img src="stickers/23_green_potion.png" alt="Green potion"></button>
+          <button class="sticker" data-sticker="24_broomstick.png" data-label="Broomstick" title="Broomstick"><img src="stickers/24_broomstick.png" alt="Broomstick"></button>
+        </div>
+
+        <p class="hint">Choose a pixel sticker, then drag it anywhere on your photo strip.</p>
+
+        <div class="sticker-tools">
+          <button id="rotateLeft" class="btn secondary" disabled>↶ ROTATE</button>
+          <button id="shrinkSticker" class="btn secondary" disabled>− SMALLER</button>
+          <button id="growSticker" class="btn secondary" disabled>＋ BIGGER</button>
+          <button id="rotateRight" class="btn secondary" disabled>ROTATE ↷</button>
+          <button id="removeSticker" class="btn secondary" disabled>✕ REMOVE SELECTED</button>
+          <button id="clearStickers" class="btn secondary">CLEAR ALL</button>
+        </div>
+        <p id="stickerStatus" class="hint">No sticker selected.</p>
+      </div>
+    </section>
+
+    <section class="result">
+      <h2>✦ YOUR MAGICAL PHOTO STRIP</h2>
+
+      <div class="strip-wrapper">
+        <canvas id="stripCanvas" width="600" height="1800"></canvas>
+        <div id="stickerLayer"></div>
+        <div id="emptyStrip">
+          <span>🏰</span>
+          <p>YOUR MAGICAL MEMORIES WILL APPEAR HERE</p>
+        </div>
+      </div>
+
+      <div class="result-controls">
+        <button id="download" class="btn primary" disabled>↓ DOWNLOAD PNG</button>
+        <button id="share" class="btn secondary" disabled>✦ QR SHARE</button>
+      </div>
+
+      <div id="shareArea" hidden>
+        <h3>YOUR MAGICAL PHOTO IS READY!</h3>
+        <img id="qrImage" alt="QR code for your photo">
+        <p id="shareLink"></p>
+      </div>
+    </section>
+
+    <footer>
+      <p>MADE WITH ♡ AND A LITTLE MAGIC</p>
+      <small>HOGWARTS PHOTO STUDIO © 2026</small>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

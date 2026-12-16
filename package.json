@@ -1,0 +1,15 @@
+
+{
+  "name": "pixel-pop-photobooth",
+  "version": "1.0.0",
+  "description": "Y2K digital photobooth",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "qrcode": "^1.5.4"
+  }
+}
